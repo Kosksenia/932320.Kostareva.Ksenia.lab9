@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №9: Калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <div class="header">Лабораторная работа №9: Калькулятор</div>
+            <div class="display">
+                <div class="previous-operand"></div>
+                <div class="current-operand">0</div>
+            </div>
+            <div class="buttons">
+                <button class="operator" data-action="clear">C</button>
+                <button class="operator" data-action="delete">⌫</button>
+                <button class="operator" data-action="percentage">%</button>
+                <button class="operator" data-action="divide">÷</button>
+                
+                <button data-number="7">7</button>
+                <button data-number="8">8</button>
+                <button data-number="9">9</button>
+                <button class="operator" data-action="multiply">×</button>
+                
+                <button data-number="4">4</button>
+                <button data-number="5">5</button>
+                <button data-number="6">6</button>
+                <button class="operator" data-action="subtract">−</button>
+                
+                <button data-number="1">1</button>
+                <button data-number="2">2</button>
+                <button data-number="3">3</button>
+                <button class="operator" data-action="add">+</button>
+                
+                <button class="zero" data-number="0">0</button>
+                <button data-action="decimal">.</button>
+                <button class="equals" data-action="calculate">=</button>
+            </div>
+        </div>
+        
+        <div class="info">
+            <h3>Инструкция по использованию:</h3>
+            <p>• Используйте кнопки или клавиатуру для ввода чисел</p>
+            <p>• Поддерживаются операции: +, −, ×, ÷, %</p>
+            <p>• C - очистка, ⌫ - удаление последней цифры</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
